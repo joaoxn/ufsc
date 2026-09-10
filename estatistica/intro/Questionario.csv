@@ -1,0 +1,39 @@
+﻿ID;Sexo;Peso;Altura;Idade;Cursinho;Dinheiro;Trabalho;Cidade;Gosta_Est;Satisf_Curso
+1;2;81;1,72;19;Sim;0;Não;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+2;1;58;1,64;20;Não;0;Sim;Florianópolis/Gde Florianópolis;Não sei;Satisfeito
+3;2;63;1,7;19;Não;0;Não;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
+4;2;78;1,84;20;Não;0;Não;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
+5;1;59;1,57;18;Sim;0;Sim;Outra cidade de SC;Sim;Satisfeito
+6;2;65;1,71;18;Não;0;Não;Florianópolis/Gde Florianópolis;Não sei;Satisfeito
+7;2;70;1,75;18;Não;0;Não;Outra cidade de SC;Sim;Muito Satisfeito
+8;2;85;1,87;22;Não;10;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+9;2;80;1,92;24;Sim;2;Sim;Cidade de outro estado;Sim;Satisfeito
+10;2;72;1,78;18;Não;0;Não;Florianópolis/Gde Florianópolis;Não sei;Satisfeito
+11;2;72;1,8;19;Sim;0;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+12;2;83;1,87;19;Não;0;Sim;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
+13;2;90;1,73;32;Não;4;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+14;2;70;1,65;20;Sim;0;Não;Outra cidade de SC;Sim;Satisfeito
+15;2;63;1,74;19;Sim;250;Sim;Cidade de outro estado;Sim;Muito Satisfeito
+16;1;68;1,62;22;Não;0;Sim;Cidade de outro estado;Não sei;Insatisfeito
+17;2;65;1,71;21;Sim;0;Não;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
+18;2;73;1,82;19;Sim;0;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+19;2;103;1,75;21;Não;0;Sim;Florianópolis/Gde Florianópolis;Não sei;Satisfeito
+20;2;58;1,7;21;Não;0,1;Sim;Outra cidade de SC;Sim;Muito Satisfeito
+21;2;110;1,75;25;Não;0,3;Não;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+22;2;65;1,68;22;Sim;0;Sim;Cidade de outro estado;Sim;Satisfeito
+23;2;84;1,72;36;Não;61,1;Sim;Cidade de outro estado;Sim;Satisfeito
+24;2;77;1,73;22;Sim;104,75;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+25;2;78;1,93;18;Não;10;Não;Florianópolis/Gde Florianópolis;Sim;Neutro
+26;2;67;1,74;19;Sim;78,25;Não;Outra cidade de SC;Sim;Satisfeito
+27;2;85;1,75;19;Sim;0;Não;Cidade de outro estado;Sim;Muito Satisfeito
+28;1;69;1,72;21;Sim;5;Sim;Cidade de outro estado;Sim;Satisfeito
+29;2;73;1,67;23;Sim;0;Não;Outra cidade de SC;Sim;Neutro
+30;1;61;1,72;17;Sim;95,25;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+31;2;53;1,65;17;Não;18;Não;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
+32;2;88;1,6;19;Não;115,65;Sim;Cidade de outro estado;Sim;Satisfeito
+33;2;42;1,63;20;Sim;0;Não;Outra cidade de SC;Não sei;Neutro
+34;2;62;1,7;20;Sim;52;Sim;Outra cidade de SC;Sim;Satisfeito
+35;2;73;1,8;24;Sim;127;Não;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
+36;1;56;1,6;18;Não;90,25;Não;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+37;2;69;1,86;19;Sim;14;Sim;Florianópolis/Gde Florianópolis;Sim;Satisfeito
+38;1;68;1,68;25;Não;0;Não;Florianópolis/Gde Florianópolis;Sim;Muito Satisfeito
